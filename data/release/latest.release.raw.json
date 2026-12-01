@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 7731866,
       "digest": "sha256:16e4d336e1389c18c0285eeeb0f417e8479094bf9e314d981b5f5037168d6f8e",
-      "download_count": 3,
+      "download_count": 48,
       "created_at": "2026-11-30T09:57:06Z",
       "updated_at": "2026-11-30T09:57:07Z",
       "browser_download_url": "https://github.com/erkamyaman/rust-anything/releases/download/v5.1.0/rust-anything-v5.1.0-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 7958651,
       "digest": "sha256:a96aabc7db183fe5bb3c7601d004a3586cdab460bc11ec6ac9f6d2d680740df3",
-      "download_count": 5,
+      "download_count": 53,
       "created_at": "2026-11-30T09:57:06Z",
       "updated_at": "2026-11-30T09:57:07Z",
       "browser_download_url": "https://github.com/erkamyaman/rust-anything/releases/download/v5.1.0/rust-anything-v5.1.0-aarch64-unknown-linux-gnu.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 7915219,
       "digest": "sha256:57655e4bed7db0a1524433186343ee0c161f495f251fabf9120f9d0393bf2358",
-      "download_count": 2,
+      "download_count": 14,
       "created_at": "2026-11-30T09:57:06Z",
       "updated_at": "2026-11-30T09:57:07Z",
       "browser_download_url": "https://github.com/erkamyaman/rust-anything/releases/download/v5.1.0/rust-anything-v5.1.0-x86_64-apple-darwin.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 7412555,
       "digest": "sha256:1a549dba9f0d5550520b3d8285e1e263199aa26618e347714334221fd7c00180",
-      "download_count": 11,
+      "download_count": 225,
       "created_at": "2026-11-30T09:57:06Z",
       "updated_at": "2026-11-30T09:57:07Z",
       "browser_download_url": "https://github.com/erkamyaman/rust-anything/releases/download/v5.1.0/rust-anything-v5.1.0-x86_64-pc-windows-msvc.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 8181302,
       "digest": "sha256:4da065607c7f4b9e7783f5440261a0f2ddf1dd2c6efb607acb48dd000991f911",
-      "download_count": 2,
+      "download_count": 259,
       "created_at": "2026-11-30T09:57:07Z",
       "updated_at": "2026-11-30T09:57:08Z",
       "browser_download_url": "https://github.com/erkamyaman/rust-anything/releases/download/v5.1.0/rust-anything-v5.1.0-x86_64-unknown-linux-gnu.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 582,
       "digest": "sha256:fc6ade1bdd70494f46589a5858ddf122e3c855abc93d7f82a12ed7355db4c1c5",
-      "download_count": 3,
+      "download_count": 111,
       "created_at": "2026-11-30T09:57:06Z",
       "updated_at": "2026-11-30T09:57:07Z",
       "browser_download_url": "https://github.com/erkamyaman/rust-anything/releases/download/v5.1.0/SHA256SUMS"
@@ -258,11 +258,11 @@
   "body": "## Highlights\n\n- **`gate` checks more than the recording.** A new `held-out` check runs fresh and perturbed inputs through the original and the port, so a port that only matches the recorded cases fails. New `spawns` and `runtime` checks refuse a port that runs the original or another program.\n- **`rust-anything selftest`** plants wrong ports and tampered recordings and checks that `diff` and `gate` refuse each one.\n- **Recordings can no longer be weakened silently.** A missing `recorded-from.json`, a changed float tolerance, a shrunk recording or new known differences fail `gate` until accepted on purpose (`--accept-*`, `--allow-large-tolerance`).\n- **Side effects are recorded.** For TS/JS, Python, Ruby, Go, Java, Kotlin, PHP and C#, `record` keeps the arguments after a call and what it printed, and `diff` compares both.\n- **Sandbox and audit log.** `record --sandbox` and `fuzz --sandbox` run the original with no network and its repository read-only. Every switch, wire, lift and gate is appended to `rust/audit.jsonl`, readable with `rust-anything log`.\n- **Swift units**: `analyze`, `bridge`, `record`, `diff` and `gate` for top-level functions.\n- **New apps in Rust, spec first**: `rust-anything new`, `spec approve` and `spec check`.\n- **Steadier `--json`**: a schema, time and port version on every result, saved last results, errors as JSON.\n- **`record` and `fuzz` reach inside encoded strings**: values inside JSON and base64 JSON arguments are varied.\n- **Faster `analyze`** on large repositories (LibreChat 134 s to 7.3 s, about 9,000 Python files 153 s to 16 s).\n- **Tamil translation** of the README and the website.\n\nUpgrading: `gate` is stricter. A port that starts a process needs a `// SPAWNS: <why>` mark where the original starts one too, a `--float-tolerance` above `1e-6` needs `--allow-large-tolerance`, and a recording without `recorded-from.json` fails unless it is marked `\"legacy_recording\": true`.\n\nThe full list is in [CHANGELOG.md](https://github.com/erkamyaman/rust-anything/blob/v5.1.0/CHANGELOG.md#510-2026-11-30).\n\n## Thanks to our contributors\n\n- @AyhamJo7: 58 PRs. Faster `analyze` on monorepos and large Python repos, `pathlib.Path` and dataclass arguments for Python, secrets kept out of `cases.jsonl`, two Python units in one front door, stricter MCP argument checks, and many fixes across `bridge`, `record`, `shadow`, `setup`, `gate`, `lift` and the docs.\n- @XiaoBinGan: Swift `UInt`/`UInt64` as `u64`, Java and Kotlin functions that read the clock, the locale or module state kept in the original, a warning when the folder holds another language, faster alias lookup, singular counts, and steadier tests.\n- @m3lonxd: lone surrogates in Python strings, `setup.py` `install_requires`, Ruby `=begin` comments, `diff`, `profile` and `bench` output fixes, and the repository folder in the `rules` and `map` hints.\n- @puretechteam: unit tests for PowerShell, C#, PHP, the harnesses, codegen, HTTP and effects.\n- @jay23606: `fuzz` restores `cases.jsonl` after an interrupted round, `doctor` checks Android build-tools, `kwargs` on TS/JS refused, and clearer MCP and `--pin-clock` wording.\n- @aaas72: `cli-help.json` regenerated, `map --json` says `c-abi`, `package --dry-run` and `bench` wording, and docs fixes.\n- @OnurrUgur: C#, Python and Ruby dependency readers, `map` marks never-recorded ports, `kwargs` checks, and `fuzz --keep` refuses secrets.\n- @Layfate: the TS union-with-arrow fix in `bridge`, and unit tests across `enable`, the app, the harnesses, Kotlin and HTTP.\n- @abiramcodes: the Tamil translation, `disable`/`enable`/`rules` fixes, charset decoding for mail, Gemfile brace groups, and `app record`/`app replay` fixes.\n- @SPD-RYUK: clearer `unsafe`, `shadow`, `go` and Android messages.\n- @RubenPanero: unit tests for the card, PHP and Java helpers.\n- @MannXo: `fuzz --sandbox` and Ruby `extend self` modules.\n- @Ilhan-separ: mail recorded with `--effects smtp` decodes the common charsets.\n- @aloneangel45: the JS codec escapes marker-shaped plain objects.\n- @brixtonpham: TS/JS unary `~` and bitwise assignments flagged as Number semantics.\n- @tony88pisa: Gemfile `group(:test) do` read as a group.\n- @Harsh28-raj: singular count in `record`'s coverage line.\n- @ammar-alfifi: the report behind keeping Java and Kotlin app-state readers in the original (#745).\n",
   "reactions": {
     "url": "https://api.github.com/repos/erkamyaman/rust-anything/releases/463176496/reactions",
-    "total_count": 2,
-    "+1": 0,
+    "total_count": 7,
+    "+1": 2,
     "-1": 0,
     "laugh": 0,
-    "hooray": 1,
+    "hooray": 4,
     "confused": 0,
     "heart": 0,
     "rocket": 1,
