@@ -14,15 +14,15 @@ x install rust-anything
 
 ## 代码洞察
 
-合计: **303,209** 行代码（覆盖前 5 种语言、共 **1483** 个文件）。
+合计: **372,142** 行代码（覆盖前 5 种语言、共 **1832** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 241,054 | 3,629 | 11,768 | 562 |
-| Json | 25,213 | 0 | 0 | 137 |
-| JavaScript | 9,093 | 464 | 334 | 99 |
-| Toml | 7,505 | 19 | 1,626 | 578 |
-| Svg | 4,002 | 1 | 1 | 107 |
+| Rust | 301,094 | 4,908 | 15,263 | 639 |
+| Json | 25,292 | 0 | 0 | 144 |
+| Svg | 12,192 | 1 | 1 | 362 |
+| JavaScript | 9,118 | 464 | 342 | 102 |
+| Toml | 7,542 | 19 | 1,627 | 585 |
 
 ## 源代码
 
@@ -32,39 +32,39 @@ x install rust-anything
 
 ## 发布
 
-- **最新版本**: `v5.1.0` (2026-11-30)
-- **最近提交**: 2026-12-01
+- **最新版本**: `v5.1.1` (2026-12-02)
+- **最近提交**: 2026-12-02
 - **Release 含资产**: 6 个
 
 ## 流行度
 
-- **Star**: 12,546 · **Fork**: 1,035 · **开放 issue**: 505 · **贡献者**: 63
+- **Star**: 13,082 · **Fork**: 1,088 · **开放 issue**: 546 · **贡献者**: 71
 
 ## 累计统计
 
-- **发布数**: 24 · **已合并 PR**: 560 · **开放 PR**: 28 · **已关闭 issue**: 466 · **开放 issue**: 39 · **提交数**: 912
+- **发布数**: 25 · **已合并 PR**: 623 · **开放 PR**: 15 · **已关闭 issue**: 523 · **开放 issue**: 23 · **提交数**: 980
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 24 | 560 | 28 | 466 | 38 | 852 |
-| last60d | 2026-10-02 | 24 | 560 | 28 | 466 | 38 | 852 |
-| 90d | 2026-09-02 | 24 | 560 | 28 | 466 | 38 | 852 |
-| last180d | 2026-06-04 | 24 | 560 | 28 | 466 | 38 | 852 |
-| 360d | 2025-12-06 | 24 | 560 | 28 | 466 | 38 | 852 |
-| last720d | 2024-12-11 | 24 | 560 | 28 | 466 | 38 | 912 |
+| 30d | 2026-11-02 | 25 | 623 | 15 | 523 | 22 | 920 |
+| last60d | 2026-10-03 | 25 | 623 | 15 | 523 | 22 | 920 |
+| 90d | 2026-09-03 | 25 | 623 | 15 | 523 | 22 | 920 |
+| last180d | 2026-06-05 | 25 | 623 | 15 | 523 | 22 | 920 |
+| 360d | 2025-12-07 | 25 | 623 | 15 | 523 | 22 | 920 |
+| last720d | 2024-12-12 | 25 | 623 | 15 | 523 | 22 | 980 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [rust-anything-v5.1.0-aarch64-apple-darwin.tar.gz](https://github.com/erkamyaman/rust-anything/releases/download/v5.1.0/rust-anything-v5.1.0-aarch64-apple-darwin.tar.gz) | 7.4 MiB | `native/darwin/arm64` |
-| [rust-anything-v5.1.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/erkamyaman/rust-anything/releases/download/v5.1.0/rust-anything-v5.1.0-aarch64-unknown-linux-gnu.tar.gz) | 7.6 MiB | `native/linux/arm64/glibc` |
-| [rust-anything-v5.1.0-x86_64-apple-darwin.tar.gz](https://github.com/erkamyaman/rust-anything/releases/download/v5.1.0/rust-anything-v5.1.0-x86_64-apple-darwin.tar.gz) | 7.5 MiB | `native/darwin/x64` |
-| [rust-anything-v5.1.0-x86_64-pc-windows-msvc.zip](https://github.com/erkamyaman/rust-anything/releases/download/v5.1.0/rust-anything-v5.1.0-x86_64-pc-windows-msvc.zip) | 7.1 MiB | `native/win/x64` |
-| [rust-anything-v5.1.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/erkamyaman/rust-anything/releases/download/v5.1.0/rust-anything-v5.1.0-x86_64-unknown-linux-gnu.tar.gz) | 7.8 MiB | `native/linux/x64/glibc` |
-| [SHA256SUMS](https://github.com/erkamyaman/rust-anything/releases/download/v5.1.0/SHA256SUMS) | 582 B | `other` |
+| [rust-anything-v5.1.1-aarch64-apple-darwin.tar.gz](https://github.com/erkamyaman/rust-anything/releases/download/v5.1.1/rust-anything-v5.1.1-aarch64-apple-darwin.tar.gz) | 8.7 MiB | `native/darwin/arm64` |
+| [rust-anything-v5.1.1-aarch64-unknown-linux-gnu.tar.gz](https://github.com/erkamyaman/rust-anything/releases/download/v5.1.1/rust-anything-v5.1.1-aarch64-unknown-linux-gnu.tar.gz) | 9.0 MiB | `native/linux/arm64/glibc` |
+| [rust-anything-v5.1.1-x86_64-apple-darwin.tar.gz](https://github.com/erkamyaman/rust-anything/releases/download/v5.1.1/rust-anything-v5.1.1-x86_64-apple-darwin.tar.gz) | 9.0 MiB | `native/darwin/x64` |
+| [rust-anything-v5.1.1-x86_64-pc-windows-msvc.zip](https://github.com/erkamyaman/rust-anything/releases/download/v5.1.1/rust-anything-v5.1.1-x86_64-pc-windows-msvc.zip) | 8.4 MiB | `native/win/x64` |
+| [rust-anything-v5.1.1-x86_64-unknown-linux-gnu.tar.gz](https://github.com/erkamyaman/rust-anything/releases/download/v5.1.1/rust-anything-v5.1.1-x86_64-unknown-linux-gnu.tar.gz) | 9.3 MiB | `native/linux/x64/glibc` |
+| [SHA256SUMS](https://github.com/erkamyaman/rust-anything/releases/download/v5.1.1/SHA256SUMS) | 582 B | `other` |
 
 ## 改进这些数据
 
@@ -75,4 +75,4 @@ rust-anything 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/ins
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T19:19:36Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T22:38:36Z._
