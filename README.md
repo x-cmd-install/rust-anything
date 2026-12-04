@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.
+Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.
 
 [![x-cmd/install — rust-anything Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/rust-anything.svg)](https://x-cmd.com/install/rust-anything)
 
@@ -14,11 +14,11 @@ x install rust-anything
 
 ## Code insight
 
-Total: **372,142** lines of code across **1832** files in the top 5 languages.
+Total: **375,699** lines of code across **1833** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 301,094 | 4,908 | 15,263 | 639 |
+| Rust | 304,644 | 5,060 | 15,403 | 640 |
 | Json | 25,292 | 0 | 0 | 144 |
 | Svg | 12,192 | 1 | 1 | 362 |
 | JavaScript | 9,118 | 464 | 342 | 102 |
@@ -33,27 +33,27 @@ Total: **372,142** lines of code across **1832** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v5.1.1` (2026-12-02)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-03
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 13,082 · **Forks**: 1,088 · **Open issues**: 546 · **Contributors**: 71
+- **Stars**: 13,528 · **Forks**: 1,138 · **Open issues**: 653 · **Contributors**: 78
 
 ## Totals (cumulative)
 
-- **Releases**: 25 · **Merged PRs**: 623 · **Open PRs**: 15 · **Closed issues**: 523 · **Open issues**: 23 · **Commits**: 980
+- **Releases**: 25 · **Merged PRs**: 685 · **Open PRs**: 30 · **Closed issues**: 581 · **Open issues**: 72 · **Commits**: 1045
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 25 | 623 | 15 | 523 | 22 | 920 |
-| last60d | 2026-10-03 | 25 | 623 | 15 | 523 | 22 | 920 |
-| 90d | 2026-09-03 | 25 | 623 | 15 | 523 | 22 | 920 |
-| last180d | 2026-06-05 | 25 | 623 | 15 | 523 | 22 | 920 |
-| 360d | 2025-12-07 | 25 | 623 | 15 | 523 | 22 | 920 |
-| last720d | 2024-12-12 | 25 | 623 | 15 | 523 | 22 | 980 |
+| 30d | 2026-11-04 | 25 | 685 | 30 | 581 | 71 | 985 |
+| last60d | 2026-10-05 | 25 | 685 | 30 | 581 | 71 | 985 |
+| 90d | 2026-09-05 | 25 | 685 | 30 | 581 | 71 | 985 |
+| last180d | 2026-06-07 | 25 | 685 | 30 | 581 | 71 | 985 |
+| 360d | 2025-12-09 | 25 | 685 | 30 | 581 | 71 | 985 |
+| last720d | 2024-12-14 | 25 | 685 | 30 | 581 | 71 | 1045 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for rust-anything lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:38:34Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:35:24Z._
