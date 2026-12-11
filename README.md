@@ -14,15 +14,15 @@ x install rust-anything
 
 ## Code insight
 
-Total: **464,820** lines of code across **1644** files in the top 5 languages.
+Total: **475,143** lines of code across **1652** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 394,530 | 10,908 | 19,162 | 714 |
-| Json | 25,978 | 0 | 0 | 147 |
+| Rust | 403,925 | 11,061 | 19,381 | 717 |
+| Json | 25,979 | 0 | 0 | 147 |
 | JavaScript | 13,637 | 830 | 600 | 124 |
 | Toml | 7,620 | 20 | 1,642 | 588 |
-| Tsx | 4,137 | 1 | 240 | 71 |
+| Tsx | 4,669 | 1 | 275 | 76 |
 
 ## Source
 
@@ -32,41 +32,41 @@ Total: **464,820** lines of code across **1644** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v5.3.0` (2026-12-10)
-- **Last commit**: 2026-12-10
+- **Latest**: `v5.3.1` (2026-12-10)
+- **Last commit**: 2026-12-11
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 15,862 · **Forks**: 1,350 · **Open issues**: 896 · **Contributors**: 110
+- **Stars**: 16,090 · **Forks**: 1,374 · **Open issues**: 909 · **Contributors**: 112
 
 ## Totals (cumulative)
 
-- **Releases**: 27 · **Merged PRs**: 1097 · **Open PRs**: 10 · **Closed issues**: 891 · **Open issues**: 5 · **Commits**: 1547
+- **Releases**: 28 · **Merged PRs**: 1128 · **Open PRs**: 9 · **Closed issues**: 898 · **Open issues**: 11 · **Commits**: 1586
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 27 | 1097 | 10 | 891 | 5 | 1475 |
-| last60d | 2026-10-11 | 27 | 1097 | 10 | 891 | 5 | 1475 |
-| 90d | 2026-09-11 | 27 | 1097 | 10 | 891 | 5 | 1475 |
-| last180d | 2026-06-13 | 27 | 1097 | 10 | 891 | 5 | 1475 |
-| 360d | 2025-12-15 | 27 | 1097 | 10 | 891 | 5 | 1475 |
-| last720d | 2024-12-20 | 27 | 1097 | 10 | 891 | 5 | 1547 |
+| 30d | 2026-11-11 | 28 | 1128 | 9 | 898 | 11 | 1514 |
+| last60d | 2026-10-12 | 28 | 1128 | 9 | 898 | 11 | 1514 |
+| 90d | 2026-09-12 | 28 | 1128 | 9 | 898 | 11 | 1514 |
+| last180d | 2026-06-14 | 28 | 1128 | 9 | 898 | 11 | 1514 |
+| 360d | 2025-12-16 | 28 | 1128 | 9 | 898 | 11 | 1514 |
+| last720d | 2024-12-21 | 28 | 1128 | 9 | 898 | 11 | 1586 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [rust-anything-v5.3.0-aarch64-apple-darwin.tar.gz](https://github.com/erkamyaman/rust-anything/releases/download/v5.3.0/rust-anything-v5.3.0-aarch64-apple-darwin.tar.gz) | 9.9 MiB | `native/darwin/arm64` |
-| [rust-anything-v5.3.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/erkamyaman/rust-anything/releases/download/v5.3.0/rust-anything-v5.3.0-aarch64-unknown-linux-gnu.tar.gz) | 10.4 MiB | `native/linux/arm64/glibc` |
-| [rust-anything-v5.3.0-x86_64-apple-darwin.tar.gz](https://github.com/erkamyaman/rust-anything/releases/download/v5.3.0/rust-anything-v5.3.0-x86_64-apple-darwin.tar.gz) | 10.3 MiB | `native/darwin/x64` |
-| [rust-anything-v5.3.0-x86_64-pc-windows-msvc.zip](https://github.com/erkamyaman/rust-anything/releases/download/v5.3.0/rust-anything-v5.3.0-x86_64-pc-windows-msvc.zip) | 9.8 MiB | `native/win/x64` |
-| [rust-anything-v5.3.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/erkamyaman/rust-anything/releases/download/v5.3.0/rust-anything-v5.3.0-x86_64-unknown-linux-gnu.tar.gz) | 10.7 MiB | `native/linux/x64/glibc` |
-| [rust-anything_5.3.0-1_amd64.deb](https://github.com/erkamyaman/rust-anything/releases/download/v5.3.0/rust-anything_5.3.0-1_amd64.deb) | 7.2 MiB | `runtime/deb/amd64` |
-| [rust-anything_5.3.0-1_arm64.deb](https://github.com/erkamyaman/rust-anything/releases/download/v5.3.0/rust-anything_5.3.0-1_arm64.deb) | 6.5 MiB | `runtime/deb/arm64` |
-| [SHA256SUMS](https://github.com/erkamyaman/rust-anything/releases/download/v5.3.0/SHA256SUMS) | 778 B | `other` |
+| [rust-anything-v5.3.1-aarch64-apple-darwin.tar.gz](https://github.com/erkamyaman/rust-anything/releases/download/v5.3.1/rust-anything-v5.3.1-aarch64-apple-darwin.tar.gz) | 10.1 MiB | `native/darwin/arm64` |
+| [rust-anything-v5.3.1-aarch64-unknown-linux-gnu.tar.gz](https://github.com/erkamyaman/rust-anything/releases/download/v5.3.1/rust-anything-v5.3.1-aarch64-unknown-linux-gnu.tar.gz) | 10.3 MiB | `native/linux/arm64/glibc` |
+| [rust-anything-v5.3.1-x86_64-apple-darwin.tar.gz](https://github.com/erkamyaman/rust-anything/releases/download/v5.3.1/rust-anything-v5.3.1-x86_64-apple-darwin.tar.gz) | 10.4 MiB | `native/darwin/x64` |
+| [rust-anything-v5.3.1-x86_64-pc-windows-msvc.zip](https://github.com/erkamyaman/rust-anything/releases/download/v5.3.1/rust-anything-v5.3.1-x86_64-pc-windows-msvc.zip) | 9.8 MiB | `native/win/x64` |
+| [rust-anything-v5.3.1-x86_64-unknown-linux-gnu.tar.gz](https://github.com/erkamyaman/rust-anything/releases/download/v5.3.1/rust-anything-v5.3.1-x86_64-unknown-linux-gnu.tar.gz) | 10.7 MiB | `native/linux/x64/glibc` |
+| [rust-anything_5.3.1-1_amd64.deb](https://github.com/erkamyaman/rust-anything/releases/download/v5.3.1/rust-anything_5.3.1-1_amd64.deb) | 7.2 MiB | `runtime/deb/amd64` |
+| [rust-anything_5.3.1-1_arm64.deb](https://github.com/erkamyaman/rust-anything/releases/download/v5.3.1/rust-anything_5.3.1-1_arm64.deb) | 6.5 MiB | `runtime/deb/arm64` |
+| [SHA256SUMS](https://github.com/erkamyaman/rust-anything/releases/download/v5.3.1/SHA256SUMS) | 778 B | `other` |
 
 ## Improve this data
 
@@ -77,4 +77,4 @@ Install metadata for rust-anything lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T15:52:33Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:07:47Z._
