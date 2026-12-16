@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 12008180,
       "digest": "sha256:093a335896b5ac57ab95efaef071bbf74dabd15450748539935ba16d962f037d",
-      "download_count": 75,
+      "download_count": 108,
       "created_at": "2026-12-14T20:56:12Z",
       "updated_at": "2026-12-14T20:56:13Z",
       "browser_download_url": "https://github.com/erkamyaman/rust-anything/releases/download/v6.1.0/rust-anything-v6.1.0-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 12476076,
       "digest": "sha256:8cc614d892c64188f751bdf020e65d5bd84c8f66f1b4e908cb8a89f331380dd5",
-      "download_count": 22,
+      "download_count": 27,
       "created_at": "2026-12-14T20:56:12Z",
       "updated_at": "2026-12-14T20:56:13Z",
       "browser_download_url": "https://github.com/erkamyaman/rust-anything/releases/download/v6.1.0/rust-anything-v6.1.0-aarch64-unknown-linux-gnu.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 12582739,
       "digest": "sha256:6a8e6661d3600ecc1f4fa6731def713fcc70cdb46751df1bb8efab7be08fa907",
-      "download_count": 22,
+      "download_count": 24,
       "created_at": "2026-12-14T20:56:12Z",
       "updated_at": "2026-12-14T20:56:13Z",
       "browser_download_url": "https://github.com/erkamyaman/rust-anything/releases/download/v6.1.0/rust-anything-v6.1.0-x86_64-apple-darwin.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 11868393,
       "digest": "sha256:853d7f429adadeb2c99f6bd46a2e439c069f9f7f7ae97125f79bd1843be9c9d9",
-      "download_count": 251,
+      "download_count": 340,
       "created_at": "2026-12-14T20:56:12Z",
       "updated_at": "2026-12-14T20:56:13Z",
       "browser_download_url": "https://github.com/erkamyaman/rust-anything/releases/download/v6.1.0/rust-anything-v6.1.0-x86_64-pc-windows-msvc.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 12948385,
       "digest": "sha256:c4977e905bc798a7cb33a76b256a806df1af1aa6632e75b84fc00cd600dad28c",
-      "download_count": 100,
+      "download_count": 166,
       "created_at": "2026-12-14T20:56:13Z",
       "updated_at": "2026-12-14T20:56:14Z",
       "browser_download_url": "https://github.com/erkamyaman/rust-anything/releases/download/v6.1.0/rust-anything-v6.1.0-x86_64-unknown-linux-gnu.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 8751464,
       "digest": "sha256:5a68857faee79e0d27df0bf5c08d0723631cd5d87ec0e40530b5e8d6d8134133",
-      "download_count": 22,
+      "download_count": 27,
       "created_at": "2026-12-14T20:56:13Z",
       "updated_at": "2026-12-14T20:56:14Z",
       "browser_download_url": "https://github.com/erkamyaman/rust-anything/releases/download/v6.1.0/rust-anything_6.1.0-1_amd64.deb"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 7902212,
       "digest": "sha256:0f0a574ab6b0e6ef5cbd206858d6a3ecd7c1eef286d6580cb2fbd332f40c5728",
-      "download_count": 17,
+      "download_count": 20,
       "created_at": "2026-12-14T20:56:13Z",
       "updated_at": "2026-12-14T20:56:14Z",
       "browser_download_url": "https://github.com/erkamyaman/rust-anything/releases/download/v6.1.0/rust-anything_6.1.0-1_arm64.deb"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 778,
       "digest": "sha256:e08cc64660690cd439d104387a15c8bd756dbc797c0cfbe66cb94573f02d5b8d",
-      "download_count": 132,
+      "download_count": 196,
       "created_at": "2026-12-14T20:56:12Z",
       "updated_at": "2026-12-14T20:56:12Z",
       "browser_download_url": "https://github.com/erkamyaman/rust-anything/releases/download/v6.1.0/SHA256SUMS"
