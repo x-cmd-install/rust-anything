@@ -14,11 +14,11 @@ x install rust-anything
 
 ## Code insight
 
-Total: **627,117** lines of code across **1832** files in the top 5 languages.
+Total: **627,343** lines of code across **1832** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 542,581 | 10,534 | 24,812 | 831 |
+| Rust | 542,806 | 10,534 | 24,821 | 831 |
 | Json | 29,557 | 0 | 0 | 170 |
 | JavaScript | 17,435 | 927 | 734 | 149 |
 | Toml | 7,787 | 21 | 1,671 | 593 |
@@ -38,22 +38,22 @@ Total: **627,117** lines of code across **1832** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 17,946 · **Forks**: 1,513 · **Open issues**: 1,068 · **Contributors**: 144
+- **Stars**: 18,096 · **Forks**: 1,520 · **Open issues**: 1,069 · **Contributors**: 144
 
 ## Totals (cumulative)
 
-- **Releases**: 31 · **Merged PRs**: 1645 · **Open PRs**: 3 · **Closed issues**: 1064 · **Open issues**: 4 · **Commits**: 3275
+- **Releases**: 31 · **Merged PRs**: 1646 · **Open PRs**: 40 · **Closed issues**: 1065 · **Open issues**: 4 · **Commits**: 3278
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 17 | 1529 | 3 | 979 | 4 | 2118 |
-| last60d | 2026-10-23 | 31 | 1645 | 3 | 1064 | 4 | 2728 |
-| 90d | 2026-09-23 | 31 | 1645 | 3 | 1064 | 4 | 2728 |
-| last180d | 2026-06-25 | 31 | 1645 | 3 | 1064 | 4 | 2728 |
-| 360d | 2025-12-27 | 31 | 1645 | 3 | 1064 | 4 | 2728 |
-| last720d | 2025-01-01 | 31 | 1645 | 3 | 1064 | 4 | 3275 |
+| 30d | 2026-11-23 | 15 | 1475 | 40 | 877 | 4 | 2121 |
+| last60d | 2026-10-24 | 31 | 1646 | 40 | 1065 | 4 | 2731 |
+| 90d | 2026-09-24 | 31 | 1646 | 40 | 1065 | 4 | 2731 |
+| last180d | 2026-06-26 | 31 | 1646 | 40 | 1065 | 4 | 2731 |
+| 360d | 2025-12-28 | 31 | 1646 | 40 | 1065 | 4 | 2731 |
+| last720d | 2025-01-02 | 31 | 1646 | 40 | 1065 | 4 | 3278 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for rust-anything lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:35:12Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T07:10:42Z._
