@@ -14,15 +14,15 @@ x install rust-anything
 
 ## Code insight
 
-Total: **631,354** lines of code across **1836** files in the top 5 languages.
+Total: **633,591** lines of code across **1837** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 546,289 | 10,877 | 25,039 | 834 |
+| Rust | 548,352 | 11,079 | 25,114 | 834 |
 | Json | 29,562 | 0 | 0 | 170 |
-| JavaScript | 17,591 | 928 | 735 | 149 |
+| JavaScript | 17,662 | 928 | 737 | 150 |
 | Toml | 7,788 | 21 | 1,671 | 593 |
-| Tsx | 6,342 | 6 | 287 | 90 |
+| Tsx | 6,343 | 6 | 287 | 90 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **631,354** lines of code across **1836** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v6.4.0` (2026-12-23)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-24
 - **Assets in release**: 8
 
 ## Popularity
 
-- **Stars**: 18,199 · **Forks**: 1,531 · **Open issues**: 1,080 · **Contributors**: 144
+- **Stars**: 18,315 · **Forks**: 1,540 · **Open issues**: 1,087 · **Contributors**: 147
 
 ## Totals (cumulative)
 
-- **Releases**: 32 · **Merged PRs**: 1683 · **Open PRs**: 20 · **Closed issues**: 1070 · **Open issues**: 10 · **Commits**: 3408
+- **Releases**: 32 · **Merged PRs**: 1704 · **Open PRs**: 18 · **Closed issues**: 1074 · **Open issues**: 13 · **Commits**: 3508
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 15 | 1453 | 20 | 865 | 10 | 2210 |
-| last60d | 2026-10-25 | 32 | 1683 | 20 | 1070 | 10 | 2820 |
-| 90d | 2026-09-25 | 32 | 1683 | 20 | 1070 | 10 | 2820 |
-| last180d | 2026-06-27 | 32 | 1683 | 20 | 1070 | 10 | 2820 |
-| 360d | 2025-12-29 | 32 | 1683 | 20 | 1070 | 10 | 2820 |
-| last720d | 2025-01-03 | 32 | 1683 | 20 | 1070 | 10 | 3408 |
+| 30d | 2026-11-25 | 13 | 1361 | 18 | 800 | 13 | 2286 |
+| last60d | 2026-10-26 | 32 | 1704 | 18 | 1074 | 13 | 2896 |
+| 90d | 2026-09-26 | 32 | 1704 | 18 | 1074 | 13 | 2896 |
+| last180d | 2026-06-28 | 32 | 1704 | 18 | 1074 | 13 | 2896 |
+| 360d | 2025-12-30 | 32 | 1704 | 18 | 1074 | 13 | 2896 |
+| last720d | 2025-01-04 | 32 | 1704 | 18 | 1074 | 13 | 3508 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for rust-anything lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:56:14Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:04:04Z._
