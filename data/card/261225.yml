@@ -1,0 +1,250 @@
+about:
+  description: "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift."
+  license: MIT
+  homepage: https://rustanything.ai
+  head: 17cbe62
+  archived: false
+  latestVersion: "v6.4.0"
+  latestRelease: "v6.4.0"
+  latestPrerelease: ""
+  collectedAt: 2026-12-25T07:03:09Z
+timeline:
+  created: 2026-11-16
+  lastCommit: 2026-12-24
+  lastVersion: 2026-12-23
+  lastRelease: 2026-12-23
+  lastPrerelease: 
+popularity:
+  star: 18315
+  watcher: 49
+  fork: 1540
+  release: 32
+  contributor: 147
+  pullRequest: 1857
+  issue: 1087
+language:
+  Rust: 16920043
+totalBytes: 16920043
+recent:
+  last30d:
+    since: 2026-11-25
+    release: 13
+    mergedPR: 1361
+    openPR: 18
+    closedIssue: 800
+    openIssue: 13
+    commit: 2286
+  last60d:
+    since: 2026-10-26
+    release: 32
+    mergedPR: 1704
+    openPR: 18
+    closedIssue: 1074
+    openIssue: 13
+    commit: 2896
+  last90d:
+    since: 2026-09-26
+    release: 32
+    mergedPR: 1704
+    openPR: 18
+    closedIssue: 1074
+    openIssue: 13
+    commit: 2896
+  last180d:
+    since: 2026-06-28
+    release: 32
+    mergedPR: 1704
+    openPR: 18
+    closedIssue: 1074
+    openIssue: 13
+    commit: 2896
+  last360d:
+    since: 2025-12-30
+    release: 32
+    mergedPR: 1704
+    openPR: 18
+    closedIssue: 1074
+    openIssue: 13
+    commit: 2896
+  last720d:
+    since: 2025-01-04
+    release: 32
+    mergedPR: 1704
+    openPR: 18
+    closedIssue: 1074
+    openIssue: 13
+    commit: 3508
+total:
+  release: 32
+  mergedPR: 1704
+  openPR: 18
+  closedIssue: 1074
+  openIssue: 13
+  commit: 3508
+---
+path: /home/runner/.x-repo/github.com/erkamyaman/rust-anything
+collectedAt: 2026-12-25T07:03:58Z
+loc:
+  Rust:
+    code: 548352
+    comments: 11079
+    blanks: 25114
+    files: 834
+  Json:
+    code: 29562
+    comments: 0
+    blanks: 0
+    files: 170
+  JavaScript:
+    code: 17662
+    comments: 928
+    blanks: 737
+    files: 150
+  Toml:
+    code: 7788
+    comments: 21
+    blanks: 1671
+    files: 593
+  Tsx:
+    code: 6343
+    comments: 6
+    blanks: 287
+    files: 90
+  TypeScript:
+    code: 5527
+    comments: 160
+    blanks: 450
+    files: 113
+  Svg:
+    code: 4100
+    comments: 1
+    blanks: 1
+    files: 122
+  Css:
+    code: 2838
+    comments: 6
+    blanks: 69
+    files: 3
+  Python:
+    code: 2674
+    comments: 22
+    blanks: 498
+    files: 46
+  Java:
+    code: 2169
+    comments: 104
+    blanks: 263
+    files: 27
+  Go:
+    code: 1448
+    comments: 103
+    blanks: 118
+    files: 15
+  Autoconf:
+    code: 1376
+    comments: 9
+    blanks: 62
+    files: 8
+  C:
+    code: 765
+    comments: 28
+    blanks: 65
+    files: 15
+  Ruby:
+    code: 611
+    comments: 61
+    blanks: 99
+    files: 15
+  CSharp:
+    code: 541
+    comments: 4
+    blanks: 74
+    files: 8
+  Php:
+    code: 519
+    comments: 40
+    blanks: 100
+    files: 23
+  Sh:
+    code: 413
+    comments: 68
+    blanks: 34
+    files: 19
+  CHeader:
+    code: 224
+    comments: 26
+    blanks: 59
+    files: 16
+  Html:
+    code: 147
+    comments: 23
+    blanks: 7
+    files: 11
+  Yaml:
+    code: 123
+    comments: 0
+    blanks: 1
+    files: 5
+  Swift:
+    code: 68
+    comments: 8
+    blanks: 9
+    files: 3
+  Kotlin:
+    code: 67
+    comments: 6
+    blanks: 9
+    files: 3
+  PowerShell:
+    code: 67
+    comments: 1
+    blanks: 11
+    files: 1
+  Nix:
+    code: 60
+    comments: 0
+    blanks: 4
+    files: 1
+  MsBuild:
+    code: 59
+    comments: 1
+    blanks: 0
+    files: 6
+  Xml:
+    code: 50
+    comments: 7
+    blanks: 0
+    files: 3
+  Sql:
+    code: 29
+    comments: 0
+    blanks: 3
+    files: 1
+  Makefile:
+    code: 5
+    comments: 0
+    blanks: 2
+    files: 1
+  Vue:
+    code: 4
+    comments: 0
+    blanks: 1
+    files: 1
+  Markdown:
+    code: 0
+    comments: 67207
+    blanks: 16694
+    files: 985
+  Text:
+    code: 0
+    comments: 1120
+    blanks: 0
+    files: 25
+total:
+  code: 634359
+  comments: 95874
+  blanks: 46817
+  files: 3313
+---
+
+---
