@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.
+Rewrite your app in Rust, piece by piece, checked against the original at every step. Claude Code plugin and skill that also works in Codex and Cursor. Ports TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.
 
 [![x-cmd/install — rust-anything Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/rust-anything.svg)](https://x-cmd.com/install/rust-anything)
 
@@ -14,15 +14,15 @@ x install rust-anything
 
 ## Code insight
 
-Total: **659,967** lines of code across **1857** files in the top 5 languages.
+Total: **676,018** lines of code across **1905** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 571,521 | 11,232 | 25,748 | 835 |
-| Json | 29,718 | 0 | 0 | 170 |
+| Rust | 584,580 | 11,386 | 26,322 | 838 |
+| Json | 30,194 | 0 | 0 | 170 |
 | JavaScript | 17,841 | 933 | 748 | 153 |
+| TypeScript | 9,327 | 160 | 569 | 151 |
 | Toml | 7,824 | 21 | 1,679 | 593 |
-| Tsx | 7,397 | 6 | 344 | 106 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **659,967** lines of code across **1857** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v6.5.0` (2026-12-29)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2026-12-31
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 18,813 · **Forks**: 1,588 · **Open issues**: 1,101 · **Contributors**: 154
+- **Stars**: 18,929 · **Forks**: 1,597 · **Open issues**: 1,102 · **Contributors**: 155
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 1971 · **Open PRs**: 11 · **Closed issues**: 1091 · **Open issues**: 10 · **Commits**: 4271
+- **Releases**: 34 · **Merged PRs**: 2070 · **Open PRs**: 14 · **Closed issues**: 1100 · **Open issues**: 2 · **Commits**: 4528
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 11 | 1405 | 11 | 604 | 10 | 2432 |
-| last60d | 2026-10-31 | 34 | 1971 | 11 | 1091 | 10 | 3397 |
-| 90d | 2026-10-01 | 34 | 1971 | 11 | 1091 | 10 | 3397 |
-| last180d | 2026-07-03 | 34 | 1971 | 11 | 1091 | 10 | 3397 |
-| 360d | 2026-01-04 | 34 | 1971 | 11 | 1091 | 10 | 3397 |
-| last720d | 2025-01-09 | 34 | 1971 | 11 | 1091 | 10 | 4271 |
+| 30d | 2026-12-01 | 10 | 1469 | 14 | 581 | 2 | 2582 |
+| last60d | 2026-11-01 | 34 | 2070 | 14 | 1100 | 2 | 3547 |
+| 90d | 2026-10-02 | 34 | 2070 | 14 | 1100 | 2 | 3547 |
+| last180d | 2026-07-04 | 34 | 2070 | 14 | 1100 | 2 | 3547 |
+| 360d | 2026-01-05 | 34 | 2070 | 14 | 1100 | 2 | 3547 |
+| last720d | 2025-01-10 | 34 | 2070 | 14 | 1100 | 2 | 4528 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for rust-anything lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:27:23Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:38:25Z._

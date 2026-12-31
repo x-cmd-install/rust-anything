@@ -2,7 +2,7 @@
 
 [English version](./README.md)
 
-Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.
+Rewrite your app in Rust, piece by piece, checked against the original at every step. Claude Code plugin and skill that also works in Codex and Cursor. Ports TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.
 
 [![x-cmd/install — rust-anything Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/rust-anything.svg?lang=zh)](https://x-cmd.com/install/rust-anything)
 
@@ -14,15 +14,15 @@ x install rust-anything
 
 ## 代码洞察
 
-合计: **659,967** 行代码（覆盖前 5 种语言、共 **1857** 个文件）。
+合计: **676,018** 行代码（覆盖前 5 种语言、共 **1905** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 571,521 | 11,232 | 25,748 | 835 |
-| Json | 29,718 | 0 | 0 | 170 |
+| Rust | 584,580 | 11,386 | 26,322 | 838 |
+| Json | 30,194 | 0 | 0 | 170 |
 | JavaScript | 17,841 | 933 | 748 | 153 |
+| TypeScript | 9,327 | 160 | 569 | 151 |
 | Toml | 7,824 | 21 | 1,679 | 593 |
-| Tsx | 7,397 | 6 | 344 | 106 |
 
 ## 源代码
 
@@ -33,27 +33,27 @@ x install rust-anything
 ## 发布
 
 - **最新版本**: `v6.5.0` (2026-12-29)
-- **最近提交**: 2026-12-30
+- **最近提交**: 2026-12-31
 - **Release 含资产**: 10 个
 
 ## 流行度
 
-- **Star**: 18,813 · **Fork**: 1,588 · **开放 issue**: 1,101 · **贡献者**: 154
+- **Star**: 18,929 · **Fork**: 1,597 · **开放 issue**: 1,102 · **贡献者**: 155
 
 ## 累计统计
 
-- **发布数**: 34 · **已合并 PR**: 1971 · **开放 PR**: 11 · **已关闭 issue**: 1091 · **开放 issue**: 10 · **提交数**: 4271
+- **发布数**: 34 · **已合并 PR**: 2070 · **开放 PR**: 14 · **已关闭 issue**: 1100 · **开放 issue**: 2 · **提交数**: 4528
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 11 | 1405 | 11 | 604 | 10 | 2432 |
-| last60d | 2026-10-31 | 34 | 1971 | 11 | 1091 | 10 | 3397 |
-| 90d | 2026-10-01 | 34 | 1971 | 11 | 1091 | 10 | 3397 |
-| last180d | 2026-07-03 | 34 | 1971 | 11 | 1091 | 10 | 3397 |
-| 360d | 2026-01-04 | 34 | 1971 | 11 | 1091 | 10 | 3397 |
-| last720d | 2025-01-09 | 34 | 1971 | 11 | 1091 | 10 | 4271 |
+| 30d | 2026-12-01 | 10 | 1469 | 14 | 581 | 2 | 2582 |
+| last60d | 2026-11-01 | 34 | 2070 | 14 | 1100 | 2 | 3547 |
+| 90d | 2026-10-02 | 34 | 2070 | 14 | 1100 | 2 | 3547 |
+| last180d | 2026-07-04 | 34 | 2070 | 14 | 1100 | 2 | 3547 |
+| 360d | 2026-01-05 | 34 | 2070 | 14 | 1100 | 2 | 3547 |
+| last720d | 2025-01-10 | 34 | 2070 | 14 | 1100 | 2 | 4528 |
 
 ## Release 资产
 
@@ -79,4 +79,4 @@ rust-anything 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/ins
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T07:27:24Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T07:38:26Z._
